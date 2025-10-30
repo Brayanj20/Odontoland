@@ -1,0 +1,392 @@
+/* ======= ESTILOS GENERALES ======= */
+body {
+  margin: 0;
+  font-family: "Poppins", Arial, sans-serif;
+  background: #f7f9fc;
+  color: #333;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* ======= NAVBAR ======= */
+header {
+  background-color: #0066cc;
+  color: white;
+  padding: 15px 0;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.logo {
+  font-size: 1.5em;
+  font-weight: bold;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.nav-links a:hover {
+  text-decoration: underline;
+}
+
+/* ======= HERO ======= */
+.hero {
+  text-align: center;
+  padding: 60px 20px;
+  background-color: #e0f3ff;
+}
+
+.hero h1 {
+  font-size: 2.2em;
+  color: #004b99;
+}
+
+/* ======= BANNERS ======= */
+.banners {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin: 40px 0;
+}
+
+.banner {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  width: 280px;
+  text-align: center;
+  padding: 20px;
+  transition: transform 0.3s ease;
+}
+
+.banner img {
+  width: 100%; 
+  height: 200px; 
+  object-fit: cover; 
+  display: block;
+}
+
+.banner:hover {
+  transform: translateY(-5px);
+}
+
+
+/* ======= FOOTER ======= */
+footer {
+  background-color: #004b99;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  position: relative;
+  margin-top: auto;
+}
+
+.social-icons {
+  position: absolute;
+  right: 25px;
+  bottom: 20px;
+  display: flex;
+  gap: 10px;
+}
+
+.social-btn {
+  width: 40px;
+  height: 40px;
+  background: white;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+  transition: transform 0.2s;
+}
+
+.social-btn img {
+  width: 22px;
+  height: 22px;
+}
+
+.social-btn:hover {
+  transform: scale(1.1);
+}
+
+.whatsapp img {
+  filter: hue-rotate(100deg);
+}
+
+.facebook img {
+  filter: hue-rotate(220deg);
+}
+
+.instagram img {
+  filter: hue-rotate(320deg);
+}
+
+/* ======= POPUP DEL ROBOT ======= */
+.popup {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.6);
+  justify-content: center;
+  align-items: center;
+  animation: fadeIn 0.6s ease-in-out;
+  z-index: 9999;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.popup-content {
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  text-align: center;
+  width: 90%;
+  max-width: 500px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+  position: relative;
+  animation: slideIn 0.6s ease-in-out;
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateY(-40px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+#close-popup {
+  position: absolute;
+  top: 8px;
+  right: 12px;
+  background: none;
+  border: none;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+#robot-text {
+  margin-top: 15px;
+  font-size: 17px;
+  line-height: 1.5;
+  color: #333;
+}
+
+
+/* ======= FORMULARIO DE CONTACTO (contacto.html) ======= */
+.formulario {
+  padding: 40px 20px;
+  max-width: 500px; /* Si esto se aplica, el formulario se verá angosto y centrado */
+  margin: 20px auto;
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+.formulario form {
+  display: flex;
+  flex-direction: column;
+}
+
+.formulario label {
+  font-weight: 600;
+  margin-top: 15px;
+  margin-bottom: 5px;
+  color: #0066cc; /* Si ves este color en las etiquetas, el CSS está funcionando */
+}
+
+/* ... y todo el resto de los estilos del formulario ... */
+
+/* ======= NUEVA SECCIÓN DE CONTACTO (contacto.html) ======= */
+.contact-grid {
+  display: flex;
+  flex-direction: column; /* Por defecto, apilado para móviles */
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 0 20px;
+  gap: 30px;
+}
+
+.map-container {
+  flex: 2; /* Ocupa más espacio en el escritorio */
+  border-radius: 10px;
+  overflow: hidden; /* Oculta el borde feo del iframe */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.map-container iframe {
+  display: block;
+}
+
+.action-box {
+  flex: 1; /* Ocupa menos espacio */
+  padding: 30px;
+  background-color: #e6f0ff; /* Un fondo azul claro para destacar */
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+}
+
+.action-box h2 {
+  color: #0066cc;
+  margin-top: 0;
+}
+
+/* Estilo para el botón de inscripción */
+.button-inscripcion {
+  display: inline-block;
+  background-color: #00cc66; /* El mismo verde del botón de enviar */
+  color: white;
+  text-decoration: none;
+  padding: 15px 30px;
+  border-radius: 5px;
+  font-weight: bold;
+  margin-top: 20px;
+  transition: background-color 0.3s, transform 0.1s;
+}
+
+.button-inscripcion:hover {
+  background-color: #00aa55;
+  transform: translateY(-1px);
+}
+
+/* Media Query para Escritorio (aplica el layout de 2 columnas) */
+@media (min-width: 768px) {
+  .contact-grid {
+    flex-direction: row; /* Cambia a fila en pantallas grandes */
+  }
+}
+/* ======= BLOG ARTICLES - LISTADO ======= */
+/* ======= BLOG ARTICLES - LISTADO ======= */
+.articulos-container {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.articulos-container h2 {
+  color: #004c99;
+  border-bottom: 2px solid #e0e0e0;
+  padding-bottom: 10px;
+  margin-bottom: 30px;
+}
+
+.articulo-card {
+  display: flex;
+  flex-direction: column; 
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  margin-bottom: 30px;
+  overflow: hidden;
+  transition: transform 0.3s;
+}
+
+.articulo-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+}
+
+.articulo-imagen {
+  flex-shrink: 0;
+  width: 100%;
+  height: 200px; 
+  overflow: hidden;
+}
+
+.articulo-imagen img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; 
+}
+
+.articulo-info {
+  padding: 20px;
+}
+
+.articulo-info h3 {
+  color: #0066cc;
+  margin-top: 5px;
+  margin-bottom: 10px;
+}
+
+.articulo-info p {
+  color: #555;
+  line-height: 1.6;
+}
+
+.categoria {
+  display: inline-block;
+  background-color: #e6f0ff;
+  color: #0066cc;
+  padding: 5px 10px;
+  border-radius: 4px;
+  font-size: 0.8em;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.leer-mas {
+  display: inline-block;
+  margin-top: 15px;
+  color: #00aa55; 
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.leer-mas:hover {
+  text-decoration: underline;
+}
+
+/* Media Query para Tablet/Escritorio (Layout horizontal) */
+@media (min-width: 768px) {
+  .articulo-card {
+    flex-direction: row; 
+    text-align: left;
+  }
+  
+  .articulo-imagen {
+    width: 30%; 
+    height: auto;
+  }
+  
+  .articulo-info {
+    width: 70%; 
+    padding-left: 30px;
+  }
+}

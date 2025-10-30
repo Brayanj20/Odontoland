@@ -1,0 +1,45 @@
+<main class="content"> <section class="hero">
+        <h1>Inscripción para Odontólogos</h1>
+        <p>...</p>
+    </section>
+<section class="formulario">
+    <form action="mailto:contacto@odontoland.com" method="post" enctype="text/plain">
+        
+        <label for="nombre">Nombre completo:</label>
+        <input type="text" id="nombre" name="nombre" placeholder="Ej: Dra. María Pérez" required />
+        
+        <label for="correo">Correo electrónico:</label>
+        <input type="email" id="correo" name="correo" placeholder="ejemplo@correo.com" required />
+        
+        <label for="telefono">Teléfono (WhatsApp):</label>
+        <input 
+          type="tel" 
+          id="telefono" 
+          name="telefono" 
+          pattern="[0-9]{10}" 
+          placeholder="Ej: 3001234567 (10 dígitos)" 
+          required 
+        />
+        
+        <label for="registro">Número de Tarjeta Profesional:</label>
+        <input type="text" id="registro" name="registro" placeholder="Ej: RNT 12345-67" required />
+
+        <label for="especialidad">Especialidad principal:</label>
+        <select id="especialidad" name="especialidad" required>
+            <option value="" disabled selected>Selecciona una opción</option>
+            <option value="General">Odontología General</option>
+            <option value="Ortodoncia">Ortodoncia</option>
+            <option value="Periodoncia">Periodoncia</option>
+            <option value="Endodoncia">Endodoncia</option>
+            <option value="Cirugia">Cirugía Oral</option>
+            <option value="Estetica">Estética Dental</option>
+            <option value="Otra">Otra (Especificar en el mensaje)</option>
+        </select>
+        
+        <label for="mensaje">Mensaje/Comentarios:</label>
+        <textarea id="mensaje" name="mensaje" rows="4" placeholder="Cuéntanos más sobre tu clínica o experiencia..."></textarea>
+        
+        <button type="submit">Enviar Solicitud de Asociación</button>
+    </form>
+    <link rel="stylesheet" href="css/style.css" />
+</section>
